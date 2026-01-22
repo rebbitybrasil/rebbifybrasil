@@ -1,0 +1,1 @@
+{"flutter":{"platforms":{"android":{"default":{"projectId":"rebbify-taxi","appId":"1:724817576648:android:332b89045f98dee02b9bfd","fileOutput":"android/app/google-services.json"}},"dart":{"lib/firebase_options.dart":{"projectId":"rebbify-taxi","configurations":{"android":"1:724817576648:android:332b89045f98dee02b9bfd","ios":"1:724817576648:ios:e066ceaa4b01c45f2b9bfd"}}}}}}

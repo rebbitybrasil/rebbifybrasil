@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "724817576648",
+    "firebase_url": "https://rebbify-taxi-default-rtdb.firebaseio.com",
+    "project_id": "rebbify-taxi",
+    "storage_bucket": "rebbify-taxi.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:724817576648:android:332b89045f98dee02b9bfd",
+        "android_client_info": {
+          "package_name": "rebbify.vsf"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "724817576648-spfrtvsmfkfa4hu69ncitq0bcfgvvhg9.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAmSl4RKn3LGBVrHihijVtl0LKC63SgOTc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "724817576648-eerbeivq5jhs2gj7pkd5kq6b0a9npi4r.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "724817576648-2n334mfq3khlbonv2nplo6l7rrsm2pee.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "rebbify.vsf"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
